@@ -7,10 +7,12 @@ In short words this project is exemplifying how works a Hospital. Let me explain
 2. The hospital could be open or close (is close for example when the whole hospital has an virus)
 3. Then the nurse take the basic information of the patient.
 4. The nurse decide if the patient need immediately attention like surgery, or need hospitalization or is a simple appointment.
-a.	In the consultation depends of the patient, could need a hospitalization.
-b.	In hospitalization a patient could need a surgery.
-c.	In surgery a patient could need an extra surgery.
-d.	And depend of each case, could discharge.
+
+   * In the consultation depends of the patient, could need a hospitalization.
+   * In hospitalization a patient could need a surgery.
+   * In surgery a patient could need an extra surgery.
+   * And depend of each case, could discharge.
+
 The classes.-
 1.	The code in txtUML of the diagram class you can see in:
 a.	/txtUml_Hospital/src/hospital/Hospital.xtxtuml
