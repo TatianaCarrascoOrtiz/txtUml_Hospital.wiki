@@ -2,10 +2,10 @@ Welcome to the txtUml_Hospital wiki!
 
 I have created this program where you can see how works txtUML, based in Hospital example. 
 In short words this project is exemplifying how works a Hospital. Let me explain you:
-1.	 A patient arrive to the hospital
-2.	The hospital could be open or close (is close for example when the whole hospital has an virus)
-3.	Then the nurse take the basic information of the patient.
-4.	The nurse decide if the patient need immediately attention like surgery, or need hospitalization or is a simple appointment.
+1. A patient arrive to the hospital
+2. The hospital could be open or close (is close for example when the whole hospital has an virus)
+3. Then the nurse take the basic information of the patient.
+4. The nurse decide if the patient need immediately attention like surgery, or need hospitalization or is a simple appointment.
 a.	In the consultation depends of the patient, could need a hospitalization.
 b.	In hospitalization a patient could need a surgery.
 c.	In surgery a patient could need an extra surgery.
