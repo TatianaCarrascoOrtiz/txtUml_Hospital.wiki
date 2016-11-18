@@ -13,15 +13,16 @@ In short words this project is exemplifying how works a Hospital. Let me explain
    * In surgery a patient could need an extra surgery.
    * And depend of each case, could discharge.
 
-The classes.-
-1.	The code in txtUML of the diagram class you can see in:
-a.	/txtUml_Hospital/src/hospital/Hospital.xtxtuml
+**The classes.-**
 
-2.	The code of state Machine that is explained the point 4, you can see:
-a.	/txtUml_Hospital/src/hospital/ Hospital_SM.xtxtuml
+1. The code in txtUML of the diagram class you can see in:
+   * /txtUml_Hospital/src/hospital/Hospital.xtxtuml
 
-3.	And the model:
-a.	/txtUml_Hospital/src/hospital/ model-info.xtxtuml
+2. The code of state Machine that is explained the point 4, you can see:
+   * /txtUml_Hospital/src/hospital/ Hospital_SM.xtxtuml
+
+3. And the model:
+   * /txtUml_Hospital/src/hospital/ model-info.xtxtuml
 
 4.	To see how is working and the graphic code(java) of the diagram class, you can see in:
 a.	/txtUml_Hospital/src/diagram/Diagram_Class.java
