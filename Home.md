@@ -2,6 +2,7 @@ Welcome to the txtUml_Hospital wiki!
 
 I have created this program where you can see how works txtUML, based in Hospital example. 
 In short words this project is exemplifying how works a Hospital. Let me explain you:
+
 1. A patient arrive to the hospital
 2. The hospital could be open or close (is close for example when the whole hospital has an virus)
 3. Then the nurse take the basic information of the patient.
