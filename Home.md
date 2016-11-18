@@ -8,42 +8,42 @@ In short words this project is exemplifying how works a Hospital. Let me explain
 3. Then the nurse take the basic information of the patient.
 4. The nurse decide if the patient need immediately attention like surgery, or need hospitalization or is a simple appointment.
 
-   * In the consultation depends of the patient, could need a hospitalization.
-   * In hospitalization a patient could need a surgery.
-   * In surgery a patient could need an extra surgery.
-   * And depend of each case, could discharge.
+     * In the consultation depends of the patient, could need a hospitalization.
+     * In hospitalization a patient could need a surgery.
+     * In surgery a patient could need an extra surgery.
+     * And depend of each case, could discharge.
 
 **The classes.-**
 
 1. The code in txtUML of the diagram class you can see in:
-   * /txtUml_Hospital/src/hospital/Hospital.xtxtuml
+     * /txtUml_Hospital/src/hospital/Hospital.xtxtuml
 
 2. The code of state Machine that is explained the point 4, you can see:
-   * /txtUml_Hospital/src/hospital/ Hospital_SM.xtxtuml
+     * /txtUml_Hospital/src/hospital/ Hospital_SM.xtxtuml
 
 3. And the model:
-   * /txtUml_Hospital/src/hospital/ model-info.xtxtuml
+     * /txtUml_Hospital/src/hospital/ model-info.xtxtuml
 
 4. To see how is working and the graphic code(java) of the diagram class, you can see in:
-   * /txtUml_Hospital/src/diagram/Diagram_Class.java
+     * /txtUml_Hospital/src/diagram/Diagram_Class.java
 
 5. The java code of the state machine is in:
-   * /txtUml_Hospital/src/diagram/Diagram_State.java
+     * /txtUml_Hospital/src/diagram/Diagram_State.java
 
 **The executable files.-**
 
 1. Two short examples without graphics are: Main.java, and Main2.java
 2. I have created a graphic example. It is the process when you arrive to the hospital, and it is open or close. You have to run the GUI_Hospital.java
 3. To execute those files, you have to edit Run Configuration, in txtUML Application:
-   * Create one:
-      - The project is hospital2
-   * The is main.Main
-      - Create the second:
-   * The project is hospital2
-      - The is main.GUI_Hospital
+    * Create one:
+       - The project is hospital2
+    * The is main.Main
+       - Create the second:
+    * The project is hospital2
+       - The is main.GUI_Hospital
 
 4. Just to see the diagrams, in “Generate diagrams from txtUML”:
-   * txtUML Project: hospital2
-   * txtUML Model: hospital
-   * txtUML diagram1: diagram.Diagram_Class
-   * txtUML diagram2: diagram.Diagram_State
+    * txtUML Project: hospital2
+    * txtUML Model: hospital
+    * txtUML diagram1: diagram.Diagram_Class
+    * txtUML diagram2: diagram.Diagram_State
